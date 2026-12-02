@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>안병규 - 나만의 네임카드</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>안병규</h1>
+        <p>기술과 창의성을 잇는 <mark>AI 친화적인</mark> 개발자</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#info">기본 정보</a></li>
+          <li><a href="#intro">소개</a></li>
+          <li><a href="#interests">관심사</a></li>
+          <li><a href="#hobby">취미</a></li>
+          <li><a href="#pet">반려동물</a></li>
+          <li><a href="#contact">연락처</a></li>
+          <li><a href="#comment">한마디</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <hr />
+
+    <main>
+      <section id="info">
+        <h2>기본 정보</h2>
+        <div class="card-list">
+          <figure class="profile-body">
+            <img
+              src="./images/profile.jpg"
+              alt="안병규의 프로필 사진"
+              width="300"
+            />
+            <figcaption>안병규 프로필 사진</figcaption>
+          </figure>
+          <table>
+          <caption>
+            안병규의 기본 정보
+          </caption>
+          <tbody>
+            <tr>
+              <th scope="row">이름</th>
+              <td>안병규</td>
+            </tr>
+            <tr>
+              <th scope="row">나이</th>
+              <td>30세</td>
+            </tr>
+            <tr>
+              <th scope="row">직업</th>
+              <td>AI 친화적인 개발자</td>
+            </tr>
+            <tr>
+              <th scope="row">핵심 키워드</th>
+              <td>
+                <abbr title="Artificial Intelligence">AI</abbr>, 웹 개발, 데이터
+                분석
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">목표</th>
+              <td>세상을 더 나은 곳으로 만드는 혁신적인 솔루션 개발하기</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </section>
+
+      <hr />
+
+      <section id="intro">
+        <h2>자기소개</h2>
+        <p>
+          안녕하세요! 기술과 창의성을 결합해 새로운 가치를 만들어 가는
+          <strong>안병규</strong>입니다. <em>인공지능</em>과 <em>웹 개발</em>을
+          바탕으로 실제 문제를 해결하는 혁신적인 솔루션을 구현하는 과정을
+          즐깁니다.
+        </p>
+        <p>
+          항상 새로운 도전을 두려워하지 않고, 배우고 실험한 기술을 통해 사용자와
+          세상에 긍정적인 변화를 더하는 개발자가 되고 싶습니다.
+        </p>
+        <blockquote>
+          <p>"도전은 성장의 기회이다."</p>
+          <footer>- 나의 개발 모토</footer>
+        </blockquote>
+      </section>
+
+      <hr />
+
+      <section id="interests">
+        <h2>관심사</h2>
+        <ul>
+          <li>인공지능과 실무 서비스 접목</li>
+          <li>사용자 중심의 웹 개발</li>
+          <li>데이터 분석을 통한 인사이트 도출</li>
+          <li>창의적인 기술 솔루션 설계</li>
+        </ul>
+      </section>
+
+      <hr />
+
+      <section id="hobby">
+        <h2>취미</h2>
+        <div class="card-list">
+          <article class="work-card">
+            <h3>게임</h3>
+            <p>
+              다양한 장르의 게임을 즐기며 전략적 사고와 문제 해결 능력을 키우는
+              것을 좋아합니다.
+            </p>
+            <ol>
+              <li>전략 시뮬레이션 게임</li>
+              <li>어드벤처 게임</li>
+              <li>온라인 게임</li>
+            </ol>
+          </article>
+          <article class="work-card">
+            <h3>여행</h3>
+            <p>여행으로 휴식하며 다시 일상으로 돌아올 에너지를 얻습니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <hr />
+
+      <section id="pet">
+        <h2>반려동물</h2>
+        <figure>
+          <img src="./images/cat.jpg" alt="귀여운 고양이 루비" width="300" />
+          <figcaption>귀여운 고양이 <strong>루비</strong></figcaption>
+        </figure>
+        <p>
+          집에서 귀여운 고양이 루비와 함께 지내며 매일 소소한 행복과 활력을 얻고
+          있습니다.
+        </p>
+      </section>
+
+      <hr />
+
+      <section id="contact">
+        <h2>연락처</h2>
+        <address>
+          이메일:
+          <a href="mailto:anbyunggyu@gmail.com">anbyunggyu@gmail.com</a>
+        </address>
+      </section>
+
+      <hr />
+
+      <section id="comment">
+        <h2>동기에게 한마디</h2>
+        <form action="#" method="post">
+          <fieldset>
+            <legend>방명록 남기기</legend>
+            <p>
+              <label for="nickname">닉네임</label><br />
+              <input
+                type="text"
+                id="nickname"
+                name="nickname"
+                placeholder="예: 함께성장"
+              />
+            </p>
+            <p>
+              <label for="impression">내 첫인상은?</label><br />
+              <select id="impression" name="impression">
+                <option value="">선택하세요</option>
+                <option value="creative">창의적이어 보여요</option>
+                <option value="reliable">든든해 보여요</option>
+                <option value="passionate">도전적이어 보여요</option>
+              </select>
+            </p>
+            <p>
+              <label for="message">응원 메시지</label><br />
+              <textarea
+                id="message"
+                name="message"
+                rows="3"
+                cols="35"
+                placeholder="같이 좋은 프로젝트 만들어 봐요!"
+              ></textarea>
+            </p>
+            <p>
+              <label>
+                <input type="checkbox" name="study" /> AI/웹 개발 이야기 나누고
+                싶어요
+              </label>
+            </p>
+            <div>
+              <button type="submit" class="btn">남기기</button>
+              <button type="reset" class="btn">지우기</button>
+            </div>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+
+    <hr />
+
+    <footer>
+      <p>
+        <small
+          >&copy; 2026 안병규. 작성일:
+          <time datetime="2026-11-30">2026-11-30</time></small
+        >
+      </p>
+    </footer>
+  </body>
+</html>
